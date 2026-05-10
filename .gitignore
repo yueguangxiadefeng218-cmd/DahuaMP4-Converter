@@ -1,0 +1,9 @@
+# DAV2MP4 .gitignore
+*.pyc
+__pycache__/
+*.spec
+build/
+dist/
+_temp.h264
+_fixed.mp4
+*.exe
